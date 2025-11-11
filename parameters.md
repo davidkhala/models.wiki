@@ -1,4 +1,3 @@
-# parameters
 Temperature: Controls the randomness of the model's output. 
 - range [0,1]
 - lower values make the output more deterministic.
@@ -13,13 +12,3 @@ Top-K: Sample from the top k tokens.
 Frequency Penalty
 - Reduce the likelihood of repeated words in a model line by penalizing words that are already used frequently.
 
-# Best practices
-- **Start a new conversation for each session**
-  - Avoid reusing conversation threads across sessions, as this can reduce accuracy due to unintended context reuse.
-
-
-
-# variant
-naming
-- `*-instruct`
-  - no system prompt: 因此没有多轮对话
